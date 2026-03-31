@@ -2,6 +2,8 @@
 AI-driven fault detection and classification in power transmission systems.
 Enhancing Remote Sensing Image Clarity: A Comparative Study of FFA-Net and GridDehazeNet
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19347616.svg)](https://doi.org/10.5281/zenodo.19347616)
+
 This repository contains the official implementation of the paper:
 
 > Enhancing Remote Sensing Image Clarity: A Comparative Study of FFA-Net and GridDehazeNet
